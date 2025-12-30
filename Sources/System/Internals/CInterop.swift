@@ -81,7 +81,6 @@ public enum CInterop {
 }
 
 #if !os(Windows)
-@available(System 99, *)
 extension CInterop {
   public typealias Stat = stat
   public typealias DeviceID = dev_t

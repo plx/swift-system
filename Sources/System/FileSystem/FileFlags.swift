@@ -45,7 +45,6 @@
 ///
 /// - Note: Only available on Darwin, FreeBSD, and OpenBSD.
 @frozen
-@available(System 99, *)
 public struct FileFlags: OptionSet, Sendable, Hashable, Codable {
   
   /// The raw C flags.
